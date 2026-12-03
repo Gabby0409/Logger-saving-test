@@ -1,0 +1,3 @@
+[console_scripts]
+tul_node = tul.tul_node:main
+

@@ -1,0 +1,35 @@
+running develop
+running egg_info
+creating tul.egg-info
+writing tul.egg-info/PKG-INFO
+writing dependency_links to tul.egg-info/dependency_links.txt
+writing entry points to tul.egg-info/entry_points.txt
+writing requirements to tul.egg-info/requires.txt
+writing top-level names to tul.egg-info/top_level.txt
+writing manifest file 'tul.egg-info/SOURCES.txt'
+reading manifest file 'tul.egg-info/SOURCES.txt'
+writing manifest file 'tul.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabriele/tul_ws/install/tul/lib/python3.10/site-packages/tul.egg-link (link to .)
+Installing tul_node script to /home/gabriele/tul_ws/install/tul/lib/tul
+
+Installed /home/gabriele/tul_ws/build/tul
+running symlink_data
+creating /home/gabriele/tul_ws/install/tul/share/ament_index
+creating /home/gabriele/tul_ws/install/tul/share/ament_index/resource_index
+creating /home/gabriele/tul_ws/install/tul/share/ament_index/resource_index/packages
+symbolically linking /home/gabriele/tul_ws/build/tul/resource/tul -> /home/gabriele/tul_ws/install/tul/share/ament_index/resource_index/packages
+symbolically linking /home/gabriele/tul_ws/build/tul/package.xml -> /home/gabriele/tul_ws/install/tul/share/tul
+creating /home/gabriele/tul_ws/install/tul/share/tul/launch
+symbolically linking /home/gabriele/tul_ws/build/tul/launch/tul.launch.py -> /home/gabriele/tul_ws/install/tul/share/tul/launch
+creating /home/gabriele/tul_ws/install/tul/share/tul/config
+symbolically linking /home/gabriele/tul_ws/build/tul/config/config.yml -> /home/gabriele/tul_ws/install/tul/share/tul/config
+creating /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/can_logger.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/jtop_logger.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/__init__.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/imodule.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/pcap_recorder.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/bag_recorder.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/csv_helper.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules
+symbolically linking /home/gabriele/tul_ws/build/tul/modules/hesai_temp.py -> /home/gabriele/tul_ws/install/tul/share/tul/modules

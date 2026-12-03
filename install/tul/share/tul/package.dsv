@@ -1,0 +1,9 @@
+source;share/tul/hook/pythonpath.ps1
+source;share/tul/hook/pythonpath.dsv
+source;share/tul/hook/pythonpath.sh
+source;share/tul/hook/ament_prefix_path.ps1
+source;share/tul/hook/ament_prefix_path.dsv
+source;share/tul/hook/ament_prefix_path.sh
+source;../../build/tul/share/tul/hook/pythonpath_develop.ps1
+source;../../build/tul/share/tul/hook/pythonpath_develop.dsv
+source;../../build/tul/share/tul/hook/pythonpath_develop.sh

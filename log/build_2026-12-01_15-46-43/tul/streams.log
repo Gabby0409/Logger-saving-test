@@ -1,0 +1,17 @@
+[0.855s] Invoking command in '/home/gabriele/tul_ws/build/tul': PYTHONPATH=/home/gabriele/tul_ws/build/tul/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabriele/tul_ws/install/tul/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabriele/tul_ws/build/tul/build --no-deps symlink_data
+[1.074s] running develop
+[1.193s] running egg_info
+[1.193s] writing tul.egg-info/PKG-INFO
+[1.194s] writing dependency_links to tul.egg-info/dependency_links.txt
+[1.194s] writing entry points to tul.egg-info/entry_points.txt
+[1.194s] writing requirements to tul.egg-info/requires.txt
+[1.194s] writing top-level names to tul.egg-info/top_level.txt
+[1.196s] reading manifest file 'tul.egg-info/SOURCES.txt'
+[1.196s] writing manifest file 'tul.egg-info/SOURCES.txt'
+[1.198s] running build_ext
+[1.198s] Creating /home/gabriele/tul_ws/install/tul/lib/python3.10/site-packages/tul.egg-link (link to .)
+[1.199s] Installing tul_node script to /home/gabriele/tul_ws/install/tul/lib/tul
+[1.199s] 
+[1.199s] Installed /home/gabriele/tul_ws/build/tul
+[1.199s] running symlink_data
+[1.249s] Invoked command in '/home/gabriele/tul_ws/build/tul' returned '0': PYTHONPATH=/home/gabriele/tul_ws/build/tul/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabriele/tul_ws/install/tul/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabriele/tul_ws/build/tul/build --no-deps symlink_data

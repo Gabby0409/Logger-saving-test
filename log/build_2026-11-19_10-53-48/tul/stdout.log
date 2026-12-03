@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing tul.egg-info/PKG-INFO
+writing dependency_links to tul.egg-info/dependency_links.txt
+writing entry points to tul.egg-info/entry_points.txt
+writing requirements to tul.egg-info/requires.txt
+writing top-level names to tul.egg-info/top_level.txt
+reading manifest file 'tul.egg-info/SOURCES.txt'
+writing manifest file 'tul.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabriele/tul_ws/install/tul/lib/python3.10/site-packages/tul.egg-link (link to .)
+Installing tul_node script to /home/gabriele/tul_ws/install/tul/lib/tul
+
+Installed /home/gabriele/tul_ws/build/tul
+running symlink_data
